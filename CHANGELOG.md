@@ -14,6 +14,9 @@ Types of changes are:
 
 ## [Unreleased]
 
+### Fixed
+* Require `python-dateutil>=2.8.1` so the date-time validator can import `ParserError` (#88).
+
 ## [0.15.1] - 2023-08-06
 
 ### Fixed
